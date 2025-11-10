@@ -1,0 +1,78 @@
+
+body {
+    background-color :beige;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items :center;
+}
+
+.container {
+    width : 40%;
+    display: grid;
+    grid-template-columns: 20% 80%;
+    grid-template-areas:
+    "c1 c1"
+    "c2 c3"
+    "c2 c4"
+    "c2 c5"
+    "c6 c6";
+    gap: 10px;
+}
+
+.box {
+    background-color: rgb(176, 185, 126);
+}
+
+.c1{
+    grid-area: c1;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.c2{
+    grid-area: c2;
+    height: 100%;
+}
+.c3{
+    grid-area: c3;
+    height: 60px;
+}
+
+.c4{
+    grid-area: c4;
+    height: 80px;
+}
+
+.c5{
+    grid-area: c5;
+    height: 80px;
+}
+
+
+.c6{
+    grid-area: c6;
+    height: 100%;
+    display: flex;
+    justify-content :center;
+    align-items: center;
+}
+
+.small-box{
+    height: 30px;
+    width: 30px ;
+    background-color: rgb(103, 107, 77);
+    margin: 1.5%;
+}
+
+@media screen and (max-width: 768px) {
+    .container {
+        width: 85%;
+    }
+    .c3,.c4,.c5{
+        height :50px
+    }
+}

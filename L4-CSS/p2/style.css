@@ -1,0 +1,10 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.container{
+    background-color: orange;
+    height: 5vh;
+    width: 50vh;
+    margin: auto;
+}

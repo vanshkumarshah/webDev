@@ -1,0 +1,29 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.usah{
+       background-color: green;
+       width:22px;
+       border-radius: 100px;
+       color: white;
+       text-align: center;
+}.navbar-1{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}.navbar-2{
+    display: flex;
+    align-items: center;
+}
+.navComb{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid grey;
+}
+input{
+background-color: rgba(128, 128, 128, 0.048);
+border-radius: 10px;
+border: 0px;
+height: 28px;
+}

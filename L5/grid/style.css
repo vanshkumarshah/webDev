@@ -1,0 +1,36 @@
+.container{
+    width: 400px;
+    height: 300px;
+    border: 2px solid black;
+    padding: 15px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(3,1fr);
+    grid-template-areas: 
+    "i-1 i-1 i-2 i-2"
+    "i-1 i-1 i-2 i-2"
+    "i-3 i-4 i-2 i-2";
+    border-radius: 15px;
+    column-gap: 25px;
+    row-gap: 25px;
+}
+.item-1{
+    grid-area: i-1;
+    background-color: red;
+    border-radius: 15px
+}
+.item-2{
+    grid-area: i-2;
+    background-color: blue;
+    border-radius: 15px
+}
+.item-3{
+    grid-area: i-3;
+    background-color: green;
+    border-radius: 15px
+}
+.item-4{
+    grid-area: i-4;
+    background-color: yellow;
+    border-radius: 15px
+}

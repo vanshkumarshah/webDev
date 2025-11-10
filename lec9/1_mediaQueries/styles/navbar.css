@@ -1,0 +1,24 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+header{
+    height: 30px;
+    background-color: red;
+    position: sticky;
+}
+header nav{
+    background-color: orange;
+    justify-items: end;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 10px;
+    padding-right: 20px;
+
+}
+header nav a{
+    color: white;
+    text-decoration: none;
+}

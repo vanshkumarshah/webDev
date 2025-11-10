@@ -1,0 +1,41 @@
+.container{
+        width: 60%;
+        margin: auto;
+}
+@media (max-width:576px) {
+    .slider{
+        display: none;
+    }
+}
+@media (max-width:768px) {
+    .container{
+        margin: 0;
+        width: 100%;
+    }
+    main{
+        width: 100%;
+    }
+     
+}
+@media (min-width:768px){
+    .container{
+        display: flex;
+    }
+}
+main{
+    font-size: 10px;
+    width: 65%;
+    background-color: lightcoral;
+}
+aside{
+    font-size: 10px;
+    width: 35%;
+    background-color: lightcyan;
+
+}
+footer{
+    height: 300px;
+    text-align: center;
+    vertical-align: middle;
+    background-color: lightgreen;
+}

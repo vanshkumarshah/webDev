@@ -1,0 +1,53 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.container{
+    height:500px;
+    width: 500px;
+    display: grid;
+    background-color: yellow;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.514);
+    grid-template-areas: 
+    'g1 g2 g2 g3'
+    'g1 g2 g2 g4'
+    'g6 g2 g2 g4'
+    'g5 g5 g5 g4';
+}
+.d1{
+    grid-area: g1;
+    background-color: aliceblue;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+}.d2{
+    grid-area: g2;
+    border-radius: 15px;
+    background-color: aqua;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}.d3{
+    grid-area: g3;
+    border-radius: 15px;
+    background-color: bisque;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}.d4{
+    grid-area: g4;
+    border-radius: 15px;
+    background-color: orange;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+}.d5{
+    grid-area: g5;
+    border-radius: 15px;
+    background-color: blueviolet;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}.d6{
+    grid-area: g6;
+    border-radius: 15px;
+    background-color: lightblue;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    
+}

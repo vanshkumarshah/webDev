@@ -1,0 +1,15 @@
+.box{
+    display: flex;
+    height: 650px;
+    /* justify-content: center; */
+    align-items: center;
+    border: 1px dotted black;
+    flex-direction: column;
+    /* flex-wrap: wrap; */
+}
+.a{
+    background-color: aqua;
+    height: 300px;
+    width: 300px;
+    margin: 20px;
+}
